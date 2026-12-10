@@ -1,0 +1,22 @@
+.star {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    font-size: 32px;
+    color: #fff762;
+    border-radius: 50%;
+    cursor: pointer;
+    user-select: none;
+}
+
+.star:focus {
+    outline: none;
+    text-shadow: 0 0 12px #fff762;
+}
+
+.star:hover {
+    text-shadow: 0 0 16px #fff762;
+}
